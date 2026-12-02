@@ -22,5 +22,6 @@ int main () {
         multiplicacao = 0;
     }
     cout << "\nA multiplicacao de todos os numeros e : " << multiplicacao << endl;
-
+    
+    return 0;
 }
